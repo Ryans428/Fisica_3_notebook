@@ -1,0 +1,176 @@
+/* css/tokens.css — Paleta claro y oscuro para el Cuaderno Virtual de Óptica */
+:root {
+  color-scheme: light;
+  --ui: "Poppins", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --serif: "Lora", Georgia, "Times New Roman", serif;
+  --mono: "Fira Code", "Cascadia Code", Consolas, monospace;
+
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --primary-ink: #1e40af;
+  --btn-bg: #2563eb;
+  --on-primary: #ffffff;
+  --secondary: #7c3aed;
+  --accent: #0891b2;
+
+  --text-main: #1e293b;
+  --text-soft: #475569;
+  --text-muted: #64748b;
+  --heading: #0f172a;
+  --link: #1d4ed8;
+
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --border: #cbd5e1;
+  --border-strong: #94a3b8;
+
+  --page: #fffdf8;
+  --page-dot: rgba(37, 99, 235, 0.13);
+  --page-rule: #dbeafe;
+  --page-margin: #f4a9a9;
+
+  --desk: #071126;
+  --desk-1: #132a5e;
+  --desk-2: #0c3b55;
+
+  --ok: #15803d;
+  --ok-bg: #ecfdf5;
+  --ok-line: #22c55e;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+  --bad-line: #ef4444;
+  --warn-ink: #92400e;
+  --warn-bg: #fffbeb;
+  --warn-line: #f59e0b;
+  --key-bg: #eff6ff;
+  --key-line: #3b82f6;
+  --code-bg: #f1f5f9;
+  --hl: #fef08a;
+  --focus: #d97706;
+  --shadow-pop: 0 18px 44px rgba(10, 23, 48, 0.22);
+
+  /* Colores de cajas pedagógicas */
+  --c-def: #1d4ed8;
+  --c-formula: #7c3aed;
+  --c-idea: #15803d;
+  --c-ojo: #c2410c;
+  --c-ejemplo: #0e7490;
+  --c-hist: #a16207;
+  --c-lab: #be185d;
+  --c-nota: #475569;
+
+  /* Colores del simulador óptico */
+  --sim-bg: #0b1222;
+  --sim-grid: rgba(148, 163, 184, 0.14);
+  --sim-axis: #94a3b8;
+  --sim-text: #e2e8f0;
+  --sim-muted: #94a3b8;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --primary: #60a5fa;
+  --primary-dark: #3b82f6;
+  --primary-ink: #93c5fd;
+  --btn-bg: #2563eb;
+  --on-primary: #ffffff;
+  --secondary: #a78bfa;
+  --accent: #22d3ee;
+
+  --text-main: #e2e8f0;
+  --text-soft: #cbd5e1;
+  --text-muted: #94a3b8;
+  --heading: #f8fafc;
+  --link: #93c5fd;
+
+  --surface: #1e293b;
+  --surface-2: #273449;
+  --border: #334155;
+  --border-strong: #475569;
+
+  --page: #141c2f;
+  --page-dot: rgba(148, 163, 184, 0.12);
+  --page-rule: rgba(148, 163, 184, 0.12);
+  --page-margin: rgba(248, 113, 113, 0.45);
+
+  --desk: #040914;
+  --desk-1: #0f172a;
+  --desk-2: #082f49;
+
+  --ok: #4ade80;
+  --ok-bg: #0f291e;
+  --ok-line: #22c55e;
+  --bad: #fca5a5;
+  --bad-bg: #2f1418;
+  --bad-line: #ef4444;
+  --warn-ink: #fcd34d;
+  --warn-bg: #2d200a;
+  --warn-line: #f59e0b;
+  --key-bg: #172554;
+  --key-line: #60a5fa;
+  --code-bg: #1e293b;
+  --hl: rgba(250, 204, 21, 0.22);
+  --focus: #fbbf24;
+  --shadow-pop: 0 18px 44px rgba(0, 0, 0, 0.55);
+
+  --c-def: #60a5fa;
+  --c-formula: #c084fc;
+  --c-idea: #4ade80;
+  --c-ojo: #fb923c;
+  --c-ejemplo: #22d3ee;
+  --c-hist: #fbbf24;
+  --c-lab: #f472b6;
+  --c-nota: #94a3b8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --primary: #60a5fa;
+    --primary-dark: #3b82f6;
+    --primary-ink: #93c5fd;
+    --btn-bg: #2563eb;
+    --on-primary: #ffffff;
+    --secondary: #a78bfa;
+    --accent: #22d3ee;
+    --text-main: #e2e8f0;
+    --text-soft: #cbd5e1;
+    --text-muted: #94a3b8;
+    --heading: #f8fafc;
+    --link: #93c5fd;
+    --surface: #1e293b;
+    --surface-2: #273449;
+    --border: #334155;
+    --border-strong: #475569;
+    --page: #141c2f;
+    --page-dot: rgba(148, 163, 184, 0.12);
+    --page-rule: rgba(148, 163, 184, 0.12);
+    --page-margin: rgba(248, 113, 113, 0.45);
+    --desk: #040914;
+    --desk-1: #0f172a;
+    --desk-2: #082f49;
+    --ok: #4ade80;
+    --ok-bg: #0f291e;
+    --ok-line: #22c55e;
+    --bad: #fca5a5;
+    --bad-bg: #2f1418;
+    --bad-line: #ef4444;
+    --warn-ink: #fcd34d;
+    --warn-bg: #2d200a;
+    --warn-line: #f59e0b;
+    --key-bg: #172554;
+    --key-line: #60a5fa;
+    --code-bg: #1e293b;
+    --hl: rgba(250, 204, 21, 0.22);
+    --focus: #fbbf24;
+    --shadow-pop: 0 18px 44px rgba(0, 0, 0, 0.55);
+    --c-def: #60a5fa;
+    --c-formula: #c084fc;
+    --c-idea: #4ade80;
+    --c-ojo: #fb923c;
+    --c-ejemplo: #22d3ee;
+    --c-hist: #fbbf24;
+    --c-lab: #f472b6;
+    --c-nota: #94a3b8;
+  }
+}

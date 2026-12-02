@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Cuaderno Virtual Interactivo de Física 3: Óptica Geométrica, Ley de Snell, Reflexión Interna Total y Espejos Esféricos con simuladores 2D, mapa mental, línea de tiempo, glosario y referencias APA 7.">
+  <meta name="theme-color" content="#071126">
+  <title>Cuaderno Virtual de Óptica: Ley de Snell y Espejos Esféricos | Física 3 — UTP</title>
+
+  <!-- Tipografía offline-friendly + KaTeX local -->
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/ui.css">
+  <link rel="stylesheet" href="css/cuaderno.css">
+  <link rel="stylesheet" href="css/simuladores.css">
+</head>
+<body>
+  <a class="skip" href="#app">Saltar al contenido</a>
+  <div id="app"></div>
+
+  <!-- KaTeX local (funciona sin conexión a internet) -->
+  <script src="vendor/katex/katex.min.js"></script>
+
+  <!-- Núcleo del cuaderno y motor físico -->
+  <script src="js/core/util.js"></script>
+  <script src="js/core/icons.js"></script>
+  <script src="js/core/latex.js"></script>
+  <script src="js/physics/optics.js"></script>
+
+  <!-- Simuladores interactivos HTML5 Canvas -->
+  <script src="js/simulators/mini-demos.js"></script>
+  <script src="js/simulators/sim-snell.js"></script>
+  <script src="js/simulators/sim-espejos.js"></script>
+
+  <!-- Arquitectura del cuaderno y hojas temáticas -->
+  <script src="js/notebook/tema.js"></script>
+  <script src="js/notebook/pages.js"></script>
+  <script src="js/content/p01_a_p03.js"></script>
+  <script src="js/content/p04_a_p07.js"></script>
+  <script src="js/content/p08_a_p11.js"></script>
+  <script src="js/content/p12_a_p14.js"></script>
+  <script src="js/notebook/app.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.Opt && window.Opt.App) {
+        window.Opt.App.init();
+      }
+    });
+  </script>
+</body>
+</html>
